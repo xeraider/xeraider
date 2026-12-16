@@ -15,12 +15,16 @@
 
 ## 🧑‍💻 About me
 
-I'm a **Computer Science and Mathematics graduate** from the University of Waikato who builds full-stack applications with **TypeScript, React, Express and REST APIs**. I enjoy working in teams using Git feature branches, pull requests and code reviews, and I care about writing maintainable solutions.
+I'm a **software developer** with a degree in **Computer Science and Mathematics** from the University of Waikato. These days I mostly build full-stack web apps with **TypeScript, React, Express and REST APIs**, but I've also worked on **machine learning, desktop apps and mobile games**. I like working in teams with Git feature branches, pull requests and code reviews, and I care about writing maintainable solutions.
 
 - 🎓 **BSc** — Computer Science (first major) & Mathematics (second major), University of Waikato
+- 🌐 **Full-stack web:** React, Node.js, Express and MongoDB, containerised with Docker and deployed through CI/CD
+- 🤖 **AI & LLM apps:** building with the **Google Gemini API** and **Claude Code**, with prompt engineering and structured LLM output
+- 🧠 **Machine learning:** trained a **TensorFlow CNN** to detect English-to-Māori code-switching in speech, using log-Mel spectrograms
+- 🖥️ **Desktop & mobile:** a **JavaFX** content manager for large-format displays and a space-themed **Android** game
+- 💻 **Languages:** TypeScript, JavaScript, Python, Java, C#, C++, C and SQL
 - 🚀 Currently in the **AI Ready Full Stack Developer Programme** at **Mission Ready HQ**, covering Azure cloud deployment, CI/CD, testing and authentication
-- 🤖 Building with AI tools: **Claude Code**, the **Google Gemini API** and structured LLM output
-- 🌱 Strengths: analytical problem-solving, clear communication and teamwork
+- 🌱 **Strengths:** analytical problem-solving, clear communication and teamwork
 - 📫 Reach me at **janithaenuka@gmail.com**
 
 ---
