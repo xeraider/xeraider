@@ -2,7 +2,7 @@
 <h3 align="center">Full-Stack Developer · Computer Science & Mathematics Graduate · New Zealand 🇳🇿</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Full-stack+developer+(React+%2B+Express);assisted+coding+with+Gemini+%26+Claude;Always+learning+something+new" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&center=true&vCenter=true&width=600&lines=Full-stack+developer;Assisted+coding+with+Gemini+%26+Claude;Always+learning+something+new" alt="Typing intro" />
 </p>
 
 <p align="center">
