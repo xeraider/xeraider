@@ -45,6 +45,7 @@ I'm a **software developer** with a degree in **Computer Science and Mathematics
 **Web & application**
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -73,11 +74,32 @@ I'm a **software developer** with a degree in **Computer Science and Mathematics
 
 ## 🚀 Featured projects
 
+### 👗 [Pattern Promotion](https://github.com/xeraider/pattern-promotion)
+`Next.js` `React` `JavaScript` `MongoDB Atlas` `CSS Modules` `Resend`
+
+<p>
+  <a href="https://patternpromotion.co.nz"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-patternpromotion.co.nz-46E3B7?style=for-the-badge" alt="Live demo: patternpromotion.co.nz" /></a>
+  <a href="https://github.com/xeraider/pattern-promotion"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
+</p>
+
+**🔗 Live site: [patternpromotion.co.nz](https://patternpromotion.co.nz)**
+
+A dress rental website for a New Zealand business, where customers can browse evening, party and formal dresses and request rental dates.
+- Built a **dress catalog** with a photo carousel for each listing and a **"Request dates" booking flow** in place of a traditional cart
+- Stored dress listings in **MongoDB Atlas** and sent booking requests by email with **Resend**
+- Added About, Support, Terms & Conditions, Privacy and Refund Policy pages, styled with **CSS Modules**
+
+> 🚧 **In development:** the site is live but still being built. Dress listings and **prices shown are placeholders, not final**.
+
 ### 🛒 [Trade Me Concept Redesign](https://github.com/xeraider/trademe-redesign)
 `React` `TypeScript` `Express` `MongoDB` `CI/CD` `Claude Code`
 
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/xeraider/trademe-redesign)
-[![Live Demo](https://img.shields.io/badge/Live_Demo-46E3B7?style=flat-square&logo=render&logoColor=black)](https://trademe-redesign.onrender.com)
+<p>
+  <a href="https://trademe-redesign.onrender.com"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-trademe--redesign.onrender.com-46E3B7?style=for-the-badge" alt="Live demo: trademe-redesign.onrender.com" /></a>
+  <a href="https://github.com/xeraider/trademe-redesign"><img src="https://img.shields.io/badge/Repo-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repo" /></a>
+</p>
+
+**🔗 Live demo: [trademe-redesign.onrender.com](https://trademe-redesign.onrender.com)**
 
 A full-stack redesign of Trade Me's Marketplace, built in a team of four.
 - Built the **comparisons feature**: compare tray, side-by-side grid and image carousel, using a React Context provider and custom hooks so listings can be added to compare from anywhere in the app
